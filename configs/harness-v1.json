@@ -1,0 +1,81 @@
+{
+  "product": "demo-harness-v1",
+  "displayName": "Demo Harness v1 (4-Clip Board)",
+  "version": "1.0.0",
+  "description": "Single bright braided cable routed sequentially from START connector through four retaining clips (C1-C4) to the END connector.",
+  "board": {
+    "width": 960,
+    "height": 540
+  },
+  "route": ["START", "C1", "C2", "C3", "C4", "END"],
+  "nodes": {
+    "START": {
+      "label": "START",
+      "kind": "start_connector",
+      "x": 115,
+      "y": 300,
+      "radius": 28
+    },
+    "C1": {
+      "label": "C1",
+      "kind": "clip",
+      "x": 270,
+      "y": 190,
+      "radius": 24
+    },
+    "C2": {
+      "label": "C2",
+      "kind": "clip",
+      "x": 455,
+      "y": 335,
+      "radius": 24
+    },
+    "C3": {
+      "label": "C3",
+      "kind": "clip",
+      "x": 625,
+      "y": 180,
+      "radius": 24
+    },
+    "C4": {
+      "label": "C4",
+      "kind": "clip",
+      "x": 755,
+      "y": 310,
+      "radius": 24
+    },
+    "END": {
+      "label": "END",
+      "kind": "end_connector",
+      "x": 850,
+      "y": 235,
+      "radius": 28
+    },
+    "WRONG_END": {
+      "label": "WRONG_END",
+      "kind": "wrong_connector",
+      "x": 845,
+      "y": 420,
+      "radius": 28
+    }
+  },
+  "alternateEndpoints": ["WRONG_END"],
+  "maxDeviationPx": 35,
+  "clipTolerancePx": 34,
+  "endpointTolerancePx": 48,
+  "hsvRanges": {
+    "comment": "Default thresholds for bright cyan/blue or bright orange/red insulated cable on dark matte board",
+    "cyan": {
+      "lower": [85, 80, 70],
+      "upper": [115, 255, 255]
+    },
+    "orange": {
+      "lower": [4, 110, 90],
+      "upper": [26, 255, 255]
+    },
+    "green": {
+      "lower": [40, 70, 60],
+      "upper": [80, 255, 255]
+    }
+  }
+}

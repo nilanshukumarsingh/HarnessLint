@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-12-31T17:41:53.262387+00:00",
+  "device": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.13.7",
+  "samples": 40,
+  "classical_cv": {
+    "runtime": "Classical HSV + Skeleton + BFS",
+    "imgsz": 960,
+    "mean_ms": 14.9,
+    "p50_ms": 14.78,
+    "p95_ms": 16.69,
+    "fps": 67.1,
+    "samples": 40
+  },
+  "models": []
+}

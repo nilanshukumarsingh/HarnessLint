@@ -1,0 +1,2 @@
+runtime,imgsz,mean_ms,p50_ms,p95_ms,fps,samples
+Classical HSV + Skeleton + BFS,960,14.9,14.78,16.69,67.1,40

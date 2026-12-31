@@ -1,0 +1,11 @@
+path: ./dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: cable
+  1: clip
+  2: start_connector
+  3: end_connector

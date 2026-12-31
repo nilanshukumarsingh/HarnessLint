@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+runs/
+*.pt
+*.onnx
+.env
+.DS_Store
